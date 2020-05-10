@@ -1,15 +1,5 @@
 Welcome to the MCC_sandbox_modDev wiki!
 
-[[File:BIS_Forum_Banner_mcc4.png|thumb|left|400px]]<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
 <br />
 
 <h1><span style="color:rgb(255,255,255);font-family:'AgencyFB',times;"><u>INTRODUCTION</u></span></h1>
