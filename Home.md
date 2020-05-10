@@ -9,7 +9,11 @@ Welcome to the MCC_sandbox_modDev wiki!
 </p><br />
 <br />
 
-<p><u style="font-style:inherit;font-weight:inherit;">'''Support as in the Make ArmA Not War Contest'''</u></p><p>http://makearmanotwar.com/entry/EbPhuUe5nR#.VHimLzGsXnM</p><p>http://makearmanotwar.com/entry/0NA6ckd8Ms#.VHgwuIusXnM</p><p><br /></p><gallery type="slideshow" showrecentuploads="true" widths="500" crop="true">
+
+
+
+
+
 </gallery>
 Highlights and need to knows
 - Complete new GUI that gives full control to the mission maker from a map perspective.
